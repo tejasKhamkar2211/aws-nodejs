@@ -45,7 +45,7 @@ app.get('/', function (req, res) {
         </style>
       </head>
       <body>
-        <h1>!!! Vitthal Vitthal !!!</h1>
+        <h1>!!! Fetched by jenkins !!!</h1>
         <img src="/nature.jpg" alt="Nature Image">
       </body>
     </html>
