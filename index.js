@@ -88,7 +88,7 @@ body {
 }
 
 nav {
-  height:76px;
+  height:76px ;
   display:flex;
   justify-content:space-between;
   align-items:center;
